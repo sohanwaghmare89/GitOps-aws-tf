@@ -1,0 +1,11 @@
+variable "cluster_name" {}
+variable "service_name" {}
+variable "task_family" {}
+variable "container_name" {}
+variable "image_url" {}
+variable "container_port" {}
+variable "cpu" {}
+variable "memory" {}
+variable "subnets" {}
+variable "security_groups" {}
+variable "execution_role_arn" {}

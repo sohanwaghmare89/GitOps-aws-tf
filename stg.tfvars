@@ -1,0 +1,11 @@
+cluster_name    = "stg-cluster"
+service_name    = "stg-service"
+task_family     = "stg-task"
+container_name  = "app"
+image_url       = "123456789012.dkr.ecr.me-central-1.amazonaws.com/app:latest"
+container_port  = 3000
+cpu             = "256"
+memory          = "512"
+subnets         = ["subnet-xxxx", "subnet-yyyy"]
+security_groups = ["sg-xxxx"]
+execution_role_arn = "arn:aws:iam::123456789012:role/ecsTaskExecutionRole"
